@@ -1,0 +1,26 @@
+{
+  "modele": "RandomForestClassifier",
+  "resampling": "SMOTEENN",
+  "seuil_decision": 0.45999999999999996,
+  "metriques_test": {
+    "F2": 0.6902,
+    "Precision": 0.4091,
+    "Recall": 0.8333,
+    "AUC": 0.8592
+  },
+  "colonnes_entree": [
+    "CreditScore",
+    "Geography",
+    "Gender",
+    "Age",
+    "Tenure",
+    "Balance",
+    "HasCrCard",
+    "IsActiveMember",
+    "EstimatedSalary",
+    "Satisfaction Score",
+    "Card Type",
+    "Point Earned",
+    "ProductsCat"
+  ]
+}
